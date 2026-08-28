@@ -1,0 +1,1 @@
+The "tracert" or "traceroute" command on windows allows your computer to give a report on each router your packet passes through until it reaches its destination. Useful to check if routers are working in a network and possibly see how far away a server is from your location.
