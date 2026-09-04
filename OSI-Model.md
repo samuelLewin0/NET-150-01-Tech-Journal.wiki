@@ -1,7 +1,8 @@
 1. Physical
 2. Data Link
+  * MAC addresses of the current (source) and next hop (destination)
 3. Network
-  3. IP addresses of sender and receiver
+  * IP addresses of sender and receiver
 4. Transport
 5. Session
 6. Presentation
@@ -14,8 +15,3 @@ Why it's important:
 
 * Assists in protocol design
 * Fosters competition
-
-
-• Layer 2 (light green) would have the MAC
-addresses of the current (source) and next hop
-(destination)
