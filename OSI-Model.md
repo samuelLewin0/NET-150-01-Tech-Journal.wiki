@@ -7,6 +7,7 @@
 5. Session
 6. Presentation
 7. Application
+<img width="547" height="418" alt="{1DBE691B-DEE5-47A8-893D-6352B954F82F}" src="https://github.com/user-attachments/assets/a77f9293-e6c7-4fe2-bb76-fb867b5910e7" />
 
 Why it's important:
 * Help narrow down problems
