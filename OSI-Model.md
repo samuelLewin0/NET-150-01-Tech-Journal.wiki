@@ -12,6 +12,5 @@ Why it's important:
 * Help narrow down problems
 * Computer programming
 * Tech vendors selling new products
-
 * Assists in protocol design
 * Fosters competition
