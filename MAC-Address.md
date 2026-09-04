@@ -8,4 +8,4 @@
 * The MAC address is 6 bytes (48 bits) in length.
 * The address is displayed in 12 hexadecimal digits.
 * e.g.
-* * 33:c4:d8:90:e2:fb
+ * 33:c4:d8:90:e2:fb
