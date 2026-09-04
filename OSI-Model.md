@@ -1,8 +1,8 @@
 1. Physical
 2. Data Link
-  a. MAC addresses of the current (source) and next hop (destination)
+  A. MAC addresses of the current (source) and next hop (destination)
 3. Network
-  b. IP addresses of sender and receiver
+  B. IP addresses of sender and receiver
 4. Transport
 5. Session
 6. Presentation
