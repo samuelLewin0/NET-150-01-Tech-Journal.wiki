@@ -12,5 +12,5 @@ a LAN allows connections of devices on the same local network
 * OR - Layer 2 Broadcasts with all FF’s in the Destination MAC
 
 ***
-LANs evolved from using a [[linear bus]] system And then to a “[[Star]](star topology)” Bus - which really took the linear model and put
+LANs evolved from using a [[linear bus]] system And then to a “[[Star](star topology)]” Bus - which really took the linear model and put
 it in Star from with Hubs
