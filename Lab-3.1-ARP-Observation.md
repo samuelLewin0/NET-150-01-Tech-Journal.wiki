@@ -13,4 +13,4 @@ Used the ping command, and a new command on Kali: "sudo ip -s -s neigh flush all
 ***
 ### Questions
 * You can dump the ARP cache on Linux using the "sudo ip -s -s neigh flush all" command in the terminal
-* This exercise, while giving me a better understanding of the ARP system in a LAN environment, it also enlightened me to a major flaw in how I was doing labs in the past; using the wrong MAC ID.
+* **Reflection:** This exercise, while giving me a better understanding of the ARP system in a LAN environment, it also enlightened me to a major flaw in how I was doing labs in the past; using the wrong MAC ID.
