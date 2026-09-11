@@ -12,5 +12,5 @@ Today we sent packets between our neighbors and read the [[MAC address]]es on bo
 
 ***
 ### Questions/Reflection
-* [[ARP]] is the 
+* [[ARP]] is a tool computers use to find the MAC address of other computers on its [[LAN]] network, specifically by sending a broadcast to every machine in the network with a specific IP address attached that you want the MAC address from
 * We can see the network traffic through Wireshark
