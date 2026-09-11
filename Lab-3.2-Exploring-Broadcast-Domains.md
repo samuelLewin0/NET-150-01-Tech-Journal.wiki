@@ -12,5 +12,5 @@ Today we sent packets between our neighbors and read the [[MAC address]]es on bo
 
 ***
 ### Questions/Reflection
-* [[ARP]]
+* [[ARP]] is the 
 * We can see the network traffic through Wireshark
