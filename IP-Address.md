@@ -52,3 +52,7 @@
 * Ex. 192.168.10.2/24
   * Means that the first 24 bits are the network portion.
   * The last 8 bits are the host portion.
+
+***
+* This tool can help you find these masks
+<img width="602" height="436" alt="{9D454F91-E55C-4CC4-98BE-3BB9B0E0E67D}" src="https://github.com/user-attachments/assets/96af78dd-a14a-446b-b01d-8a45827c86b5" />
