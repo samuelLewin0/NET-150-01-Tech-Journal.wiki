@@ -58,3 +58,20 @@
 * Reserved Ranges
   * A = 127.0.0.0/8 Loopback
   * B = 169.254.0.0/16 Link-Local Host Only
+
+***
+### Subnetting Example
+<img width="732" height="491" alt="{BAC9BB61-3013-465D-A352-D7FD7F878307}" src="https://github.com/user-attachments/assets/93d3e9f2-32ec-4b18-9403-eb75b4e07785" />
+* Four Networks:
+  * Central Campus: 1,000 Hosts
+  * West Campus: 500 Hosts
+  * East Campus: 500 Hosts
+  * Wireless Network: 1,600 Hosts
+<img width="692" height="219" alt="{151666FE-68FB-466F-98F7-B1299F0AE8A7}" src="https://github.com/user-attachments/assets/0260b0be-1d53-41c7-86e3-b88bea173b19" />
+* So, Four Networks:
+  * Central Campus: 1,000 Hosts can use /22 (or 255.255.252.0)
+  * West Campus: 500 Hosts can use /23 (or 255.255.254.0)
+  * East Campus: 500 Hosts can use /23 (or 255.255.254.0)
+  * Wireless Network: 1,600 Hosts can use /21 (or 255.255.248.0)
+<img width="1002" height="515" alt="{442BB86B-2AC2-463F-BDB6-2EE62D563659}" src="https://github.com/user-attachments/assets/77174dcf-f1c9-459c-b2b9-54628d74a8a2" />
+<img width="685" height="529" alt="{04E1EFC1-39A7-4D7F-A6D3-AD5055F3CE45}" src="https://github.com/user-attachments/assets/389d8257-490a-40da-89bc-d02a4616df97" />
