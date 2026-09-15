@@ -73,5 +73,5 @@
   * West Campus: 500 Hosts can use /23 (or 255.255.254.0)
   * East Campus: 500 Hosts can use /23 (or 255.255.254.0)
   * Wireless Network: 1,600 Hosts can use /21 (or 255.255.248.0)
-<img width="1002" height="515" alt="{442BB86B-2AC2-463F-BDB6-2EE62D563659}" src="https://github.com/user-attachments/assets/77174dcf-f1c9-459c-b2b9-54628d74a8a2" />
+<img width="998" height="513" alt="{4A3E2E2C-D791-49D2-8930-E31CFA2F980A}" src="https://github.com/user-attachments/assets/fc46fa39-3b37-4de9-bf5f-b59de670aab0" />
 <img width="685" height="529" alt="{04E1EFC1-39A7-4D7F-A6D3-AD5055F3CE45}" src="https://github.com/user-attachments/assets/389d8257-490a-40da-89bc-d02a4616df97" />
