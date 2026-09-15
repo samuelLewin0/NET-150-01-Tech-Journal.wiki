@@ -42,3 +42,13 @@
   * /16 is also 255.255.0.0
   * /24 is 255.255.255.0
   * Basically – all 1’s for the Network ID
+
+***
+* Instead of using a subnet mask you can use CIDR notation (Prefix Mask)
+* Prefix Mask (aka CIDR Notation):
+  * The address is followed by a number that represents the number The address is followed by a number that represents the number of bits (prefix length), beginning from the left, that apply to the of bits (prefix length), beginning from the left, that apply to the network.
+  * A slash (/) is used to separate the address and the prefix length. A slash (/) is used to separate the address and the prefix length.
+
+* Ex. 192.168.10.2/24
+  * Means that the first 24 bits are the network portion.
+  * The last 8 bits are the host portion.
