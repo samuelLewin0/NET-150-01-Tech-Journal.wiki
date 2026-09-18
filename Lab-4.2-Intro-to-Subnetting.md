@@ -1,16 +1,15 @@
 ### Summary
-Today we used Packet Tracer to simulate [[subnetting]].
+Today we used Packet Tracer to simulate [[subnet]]ting.
 
 ***
 ### Commands
-* "ipconfig /all" to find our MAC addresses and find our [[ip address]]es
-* "ping" allowed us to send packets to an ip address, and with [[Wireshark]] we could see the packets we were sending and receiving
+* Used the "PDU" tool to simulate packets being sent between the subnetworks in the lab. Simply click the tool icon (envelope with plus) then click the source and destination, and it should run automatically.
 
 ***
 ### Troubleshooting
-* My computer was running very slowly and with lots of buffers so I had to unplug and re-plug it
+* N/A
 
 ***
 ### Questions/Reflection
-* [[ARP]] is a tool computers use to find the MAC address of other computers on its [[LAN]] network, specifically by sending a broadcast to every machine in the network with a specific IP address attached that you want the MAC address from
-* We can see the network traffic through Wireshark
+* Make sure to set up your [[IP address]]es and subnets properly
+* When using various sized subnets, it can get confusing very quickly, so for simpler cases, using one consistent size can help reduce the complication.
