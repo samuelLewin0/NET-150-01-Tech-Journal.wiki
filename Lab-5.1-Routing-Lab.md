@@ -1,5 +1,5 @@
 ### Summary
-Today we used Cisco Packet Tracer to simulate the use of a router in a network.
+* Today we used Cisco Packet Tracer to simulate the use of a router in a network.
 
 ***
 ### Commands
