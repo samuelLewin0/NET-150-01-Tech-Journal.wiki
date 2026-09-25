@@ -8,7 +8,7 @@ Today we sent packets between our neighbors and read the [[MAC address]]es on bo
 
 ***
 ### Troubleshooting
-* My computer was running very slowly and with lots of buffers so I had to unplug and re-plug it
+* My computer was running very slowly and with lots of buffers so I had to unplug and re-plug it for 5 seconds, which fixed the problem, and in future labs I will likely do this before I turn on my machine so I don't have to deal with it at all.
 
 ***
 ### Questions/Reflection
