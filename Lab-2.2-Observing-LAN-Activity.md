@@ -1,5 +1,5 @@
 ### Summary
-Today we sent packets between our neighbors and read the [[MAC address]]es on both machines to check for consistency.
+* Introduction to [[Wireshark]]. Today we used [[Wireshark]] to read all packets that are sent through our device, specifically we pinged specific addresses in order to see more information about the packets we are sending. This includes the [[MAC Address]]es and [[IP Address]]es of our system and the targeted system.
 
 ***
 ### Commands
@@ -8,9 +8,11 @@ Today we sent packets between our neighbors and read the [[MAC address]]es on bo
 
 ***
 ### Troubleshooting
-* My computer was running very slowly and with lots of buffers so I had to unplug and re-plug it
+* N/A
 
 ***
 ### Questions/Reflection
-* [[ARP]] is a tool computers use to find the MAC address of other computers on its [[LAN]] network, specifically by sending a broadcast to every machine in the network with a specific IP address attached that you want the MAC address from
-* We can see the network traffic through Wireshark
+* [[MAC Address]]
+* [[Wireshark]]
+* We could find a protocol in Wireshark by typing out the protocol in the filter search bar, which would then filter down to only those packets.
+* This lab was really interesting, as I had never seen Wireshark before, but this tool seems extremely useful for seeing all of the network traffic that is going through your system and troubleshooting various things.
