@@ -10,7 +10,7 @@ Intro to [[OSI Model]]. In the command prompt on the Windows Proxmox VM, we went
 
 ***
 ### Troubleshooting
-* Had to turn off the windows defender firewall to get the commands to work
+* Had to turn off the windows defender firewall in the windows settings app to get the commands to work.
 
 ***
 ### Questions/Reflection
