@@ -1,16 +1,17 @@
 ### Summary
-Today we sent packets between our neighbors and read the [[MAC address]]es on both machines to check for consistency.
+Intro to [[OSI Model]]. In the command prompt on the Windows Proxmox VM, we went over how to use various commands to find the IP addresses of various servers of certain domains and machines.
 
 ***
 ### Commands
-* "ipconfig /all" to find our MAC addresses and find our [[ip address]]es
-* "ping" allowed us to send packets to an ip address, and with [[Wireshark]] we could see the packets we were sending and receiving
+* "ipconfig" & "ipconfig /all" to find our MAC addresses and find our [[ip address]]es.
+* "ping" allowed us to send packets to an ip address.
+* "tracert" allowed us to see which routers our packet traveled through to get to and from our destination.
+* "nslookup" allowed us to find the ip address of a specific domain name or visa versa.
 
 ***
 ### Troubleshooting
-* My computer was running very slowly and with lots of buffers so I had to unplug and re-plug it
+* Had to turn off the windows defender firewall to get the commands to work
 
 ***
 ### Questions/Reflection
-* [[ARP]] is a tool computers use to find the MAC address of other computers on its [[LAN]] network, specifically by sending a broadcast to every machine in the network with a specific IP address attached that you want the MAC address from
-* We can see the network traffic through Wireshark
+* Nice and easy lab today, learned what seem to be some crucial commands for the future.
