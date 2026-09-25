@@ -1,16 +1,17 @@
 ### Summary
-Today we sent packets between our neighbors and read the [[MAC address]]es on both machines to check for consistency.
+Introduction to Cisco's Packet Tracer Application. Created a network almost resembling a [[Star Topology]] using Packet Tracer. 
 
 ***
 ### Commands
-* "ipconfig /all" to find our MAC addresses and find our [[ip address]]es
-* "ping" allowed us to send packets to an ip address, and with [[Wireshark]] we could see the packets we were sending and receiving
+* We used the "ping" command in the desktop tab of PC one to test the functionality of the system, by sending a packet through it.
 
 ***
 ### Troubleshooting
-* My computer was running very slowly and with lots of buffers so I had to unplug and re-plug it
+* N/A
 
 ***
 ### Questions/Reflection
-* [[ARP]] is a tool computers use to find the MAC address of other computers on its [[LAN]] network, specifically by sending a broadcast to every machine in the network with a specific IP address attached that you want the MAC address from
-* We can see the network traffic through Wireshark
+* We used the deploy tool at the bottom of the screen in Packet Tracer to place 6 PCs and 2 switches then connected them using copper ethernet cables.
+* We could find the command prompt in the desktop tab of the PC.
+* We connected the devices by choosing copper wire in the bottom menu then clicking on each machine and choosing fast ethernet, then we used copper cross-over cable between the switches on gigabit ethernet.
+* This was a more complicated lab than the last, introducing a bunch of new ideas, specifically about hardware, but it wasn't too difficult to understand and get used to.
