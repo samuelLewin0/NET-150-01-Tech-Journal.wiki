@@ -19,5 +19,5 @@ a LAN allows connections of devices on the same local network
 
 ***
 ### How do systems in a LAN find each other’s MAC addresses?
-* They ask with [[Address Resolution Protocol]]
+* They ask with [[ARP]]
 
