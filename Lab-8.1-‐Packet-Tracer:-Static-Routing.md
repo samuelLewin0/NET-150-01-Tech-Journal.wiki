@@ -4,7 +4,7 @@ Today we used Packet Tracer to simulate configuring static routing tables of dif
 ***
 ### Commands / Instructions
 * Used the "show ip route" command in the router in order to view the router's IP routing table
-* Used the "[router name](config)#ip route [network address] [subnet mask] [next hop ip address]" in order to 
+* Used the "[router name] (config)#ip route [network address] [subnet mask] [next hop ip address]" in order to 
 
 ***
 ### Troubleshooting
