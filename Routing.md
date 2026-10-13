@@ -18,3 +18,18 @@
 * This is commonly used to send all Internet traffic to ISP
 * That way, routers on a network like Champlain only need to know the internal Champlain network addresses
 * All other network can be sent to the ISP
+
+***
+### How are Routing Tables Built?
+* Direct Connection: Automatically added to table
+* Static:
+  * Network admins can type them into the router configuration
+  * e.g.: ip route 192.168.4.0 255.255.255.0 192.168.3.2 FA0/1
+  * Does not scale well – Imagine having to do that for 100’s of networks on
+dozens of routers!
+* Dynamic:
+  * Use protocols so that the routers can send routing table information to
+their neighbors! More on this later
+
+***
+<img width="1012" height="570" alt="{FFA522ED-8706-410B-824D-DB3F178CAA6C}" src="https://github.com/user-attachments/assets/07a2be77-fb14-45cd-860c-9f38b5b6b276" />
