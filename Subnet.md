@@ -75,3 +75,5 @@
   * Wireless Network: 1,600 Hosts can use /21 (or 255.255.248.0)
 <img width="998" height="513" alt="{4A3E2E2C-D791-49D2-8930-E31CFA2F980A}" src="https://github.com/user-attachments/assets/fc46fa39-3b37-4de9-bf5f-b59de670aab0" />
 <img width="685" height="529" alt="{04E1EFC1-39A7-4D7F-A6D3-AD5055F3CE45}" src="https://github.com/user-attachments/assets/389d8257-490a-40da-89bc-d02a4616df97" />
+<img width="926" height="551" alt="{673383CD-D015-419D-AE72-B299E4FC2A0B}" src="https://github.com/user-attachments/assets/34179661-1347-4f13-8eec-8850b3b5df50" />
+
