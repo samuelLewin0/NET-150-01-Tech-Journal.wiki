@@ -3,12 +3,12 @@ Today we used Wireshark in the Windows VM to understand how the traceroute comma
 
 ***
 ### Commands / Instructions
-* Traceroute (tracert [ip address]) command was used to review functionality in a system, specifically in this lab, it was also used to understand how the command works.
+* Traceroute ([[tracert]] [ip address]) command was used to review functionality in a system, specifically in this lab, it was also used to understand how the command works.
 * Ping [ip address] was used to send a packet to a specific ip address and receive a response, also being used to see functionality, additionally in this lab, in combination with Wireshark it was used to see how many hops the packet was allocated to get to the destination, Time-to-Live (TTL).
 
 ***
 ### Troubleshooting
-* Had updated Wireshark causing the settings to be reset and be reconfigured to search the right network, for this lab, we were searching over ethernet.
+* Had updated [[Wireshark]] causing the settings to be reset and be reconfigured to search the right network, for this lab, we were searching over ethernet.
 
 ***
 ### Questions / Reflection
