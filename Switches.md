@@ -5,7 +5,7 @@
 * Keep track of which MAC addresses are connected to which physical ports
 
 ***
-###What are Switch Lookup Tables?
+### What are Switch Lookup Tables?
 
 ***
 Switches store MAC address and Port information in a table
