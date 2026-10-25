@@ -19,10 +19,10 @@
 
 * Here is the configuration for R2 in our example:
   * From "config" mode type:
-    * router rip
+    * "router rip"
   * This will now put you in "router config mode"
   * Then specify the version with
-    * version 2
-  * And then specify the networks directly connected to Router 2
-    * network 192.168.30.0
-    * network 10.10.20.0
+    * "version 2"
+  * And then specify the networks directly connected to the Router, i.e:
+    * "network 192.168.30.0"
+    * "network 10.10.20.0"
