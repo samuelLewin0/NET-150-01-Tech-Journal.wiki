@@ -23,6 +23,6 @@
   * This will now put you in "router config mode"
   * Then specify the version with
     * "version 2"
-  * And then specify the networks directly connected to the Router, i.e:
+  * And then specify the networks directly connected to the Router, i.e.:
     * "network 192.168.30.0"
     * "network 10.10.20.0"
