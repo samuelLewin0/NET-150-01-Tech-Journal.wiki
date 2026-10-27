@@ -1,19 +1,16 @@
 ### Summary
-Today we used Packet Tracer to simulate creating a system of network and configure static routing tables of different routers in that network to allow it to function.
+Today we used Packet Tracer to learn how a multilayer router works and figure out how to use it for routing.
 
 ***
 ### Commands / Instructions
-* Used the "show ip route" command in the router in order to view the router's IP routing table.
-* To enter config mode enter "enable" then "config terminal"
-* Used the "[router name] (config)#ip route [network address] [subnet mask] [next hop ip address]" in order to create a route in the routers static routing table.
 * Used the ping / PDU command / tool in order to test the functionality of the system.
 
 ***
 ### Troubleshooting
-* Accidently inputted the wrong network address into one of the static routes and had use the simulation tool to find where the packet errored.
-* Fortunately the fix was easy, as I had simply forgot to change the network address from the last route on the East Router. 
-* I was able to input a new static route to the table, and it quickly began to work.
+* N/A
 
 ***
 ### Questions / Reflection
-* This was a good review for me on creating static routes, and I am now wondering how this can be optimized and automated and am excited to see where this goes in the future.
+* 
+* In Packet Tracer, you can enter simulation mode by pressing the robot icon in the bottom right of the workspace, there should be text reading "simulation" as well.
+* While in simulation mode, press the button that says "show all/none". This will remove all of the current filters, you can add new ones by clicking the edit filters button. This will bring up a new window which will let you choose filters in the categories of IPv4, IPv6, or Misc.
