@@ -1,5 +1,5 @@
 ### Summary
-Today we used Packet Tracer to simulate creating a system of network and configure static routing tables of different routers in that network to allow it to function.
+Today we used Packet Tracer to simulate creating a system of networks and configure static routing tables of different routers in that network to allow it to function.
 
 ***
 ### Commands / Instructions
