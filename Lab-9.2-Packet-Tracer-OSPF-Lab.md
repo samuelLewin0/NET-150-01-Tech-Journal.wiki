@@ -17,4 +17,4 @@ Today we used Packet Tracer to simulate creating a system of networks and config
 
 ***
 ### Questions / Reflection
-* Interesting lab introducing the concept of OSPF which I could see myself using in the future. It seems like a much better alternative to static routes as you have to input much less information, and the system regulates itself.
+* Interesting lab introducing the concept of OSPF which I could see myself using in the future. It seems like a much better alternative to static routes as you have to input much less information, and the system regulates itself, only having to add new information when you add new networks to the system.
